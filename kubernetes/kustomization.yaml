@@ -10,4 +10,4 @@ resources:
 images:
   - name: cicd-demo-app
     newName: kiranitth/cicd-demo-app
-    newTag: bootstrap
+    newTag: "edfddc0ef81d437401bd25ff13d4e06be9b667c8"
