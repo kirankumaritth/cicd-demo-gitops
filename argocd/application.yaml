@@ -9,7 +9,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/YOUR_GITHUB_USERNAME/cicd-demo-gitops.git
+    repoURL: https://github.com/kirankumaritth/cicd-demo-gitops.git
     targetRevision: main
     path: kubernetes
 
